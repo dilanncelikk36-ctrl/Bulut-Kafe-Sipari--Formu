@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulut Kafe-Sipariş Formu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <main>
+    <form>
+        <h1>☕ Bulut Kafe</h1>
+        <p>Siparişini oluştur hazır olunca haber verelim.</p>
+
+        <div class="row">
+            <label>Ad Soyad
+                <input type="text" placeholder="Adınız" required />
+            </label>
+
+            <label>
+                Telefon
+                <input type="tel" placeholder="05xxxxxxxxx" pattern="05[0-9]{9}" required />
+            </label>
+        </div>
+
+        <label>
+            E-posta
+            <input type="email" placeholder="ornek@email.com" required />
+        </label>
+
+<!--kahve ve adet-->
+        <div class="row">
+            <label>
+                Kahve
+                <select required>
+                    <option>Seçiniz</option>
+                    <option>Latte</option>
+                    <option>Cappucino</option>
+                    <option>Espresso</option>
+                    <option>Türk Kahvesi</option>
+                </select>
+            </label>
+
+            <label>
+                Adet
+                <input type="number" placeholder="1" min="1" max="10" />
+            </label>
+        </div>
+
+        <!-- Boyut-radio -->
+         <fieldset>
+            <legend>Boyut</legend>
+            <label><input type="radio" name="size" checked /><span>Küçük</span></label>
+            <label><input type="radio" name="size"/><span>Orta</span></label>
+            <label><input type="radio" name="size"/><span>Büyük</span></label>
+         </fieldset>
+
+          <!-- Ekstralar -->
+         <fieldset>
+            <legend>Ekstralar</legend>
+            <label><input type="checkbox" name="milk"/><span>Süt</span></label>
+            <label><input type="checkbox" name="syrup"/><span>Şurup</span></label>
+            <label><input type="checkbox" name="cream"/><span>Krema</span></label>
+         </fieldset>
+
+         <button type="submit">Sipariş Ver</button>
+    </form>
+ </main>   
+</body>
+</html>
